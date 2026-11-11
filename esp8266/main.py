@@ -8,6 +8,8 @@ import network
 from umqtt_simple import MQTTClient
 
 
+import utils.transport
+import utils.session
 # ============================================================
 # WIFI
 # ============================================================
